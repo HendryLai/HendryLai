@@ -1,567 +1,585 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>賴昆佑 Hendry Lai | Application Architect / Enterprise Architect / Principal Technical Consultant</title>
-
-  <!-- Modern Fonts -->
+  <title>賴昆佑 Hendry Lai | 履歷 (CV)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@300;400;500;700&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Default Light Theme */
+      --bg-body: #ffffff;
+      --bg-card: #ffffff;
+      --primary: #0284c7;       /* Pure Sky Blue (天空藍) */
+      --text-dark: #0f172a;
+      --text-gray: #334155;
+      --text-muted: #475569;
+      --border-color: #beeef4;  /* Unified Soft light blue border (#beeef4) */
+      --bg-gray: #beeef4;       /* Unified Soft light blue background (#beeef4) */
+      
+      /* Control buttons style variables */
+      --controls-btn-bg: #ffffff;
+      --controls-btn-border: #beeef4;
+      --controls-btn-text: #0f172a;
+      --controls-btn-shadow: 0 4px 10px rgba(2, 132, 199, 0.08);
+    }
 
-  <meta name="description" content="擁有 18+ 年 IT 領域資歷，現任 IBM Consulting 應用系統架構師。專精於跨國企業與泛金融核心系統轉換的頂層規劃、微服務解耦與雲原生架構落地。">
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://hendrylai.github.io/">
-  <meta property="og:title" content="賴昆佑 Hendry Lai | Enterprise & Application Architect">
-  <meta property="og:description"
-    content="擁有 18+ 年 IT 領域資歷，現任 IBM Consulting 應用系統架構師。專精於跨國企業與泛金融核心系統轉換的頂層規劃、微服務解耦與雲原生架構落地。">
-  <meta property="og:image" content="https://hendrylai.github.io/images/og-image.png">
+    [data-theme="dark"] {
+      /* Dark Theme */
+      --bg-body: #0f172a;
+      --bg-card: #1e293b;
+      --primary: #38bdf8;       /* Lighter Sky Blue for high contrast */
+      --text-dark: #f8fafc;
+      --text-gray: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border-color: #1e293b;  /* Dark slate border */
+      --bg-gray: rgba(56, 189, 248, 0.15); /* Translucent sky blue */
+      
+      --controls-btn-bg: #1e293b;
+      --controls-btn-border: #334155;
+      --controls-btn-text: #f8fafc;
+      --controls-btn-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
 
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://hendrylai.github.io/">
-  <meta property="twitter:title" content="賴昆佑 Hendry Lai | Enterprise & Application Architect">
-  <meta property="twitter:description"
-    content="擁有 18+ 年 IT 領域資歷，現任 IBM Consulting 應用系統架構師。專精於跨國企業與泛金融核心系統轉換的頂層規劃、微服務解耦與雲原生架構落地。">
-  <meta property="twitter:image" content="https://hendrylai.github.io/images/og-image.png">
+    /* Transition for smooth theme switching */
+    body, header, h1, h2, h3, p, ul, li, blockquote, table, th, td, a, span, svg {
+      transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+    }
 
-  <link rel="stylesheet" href="css/styles.css">
+    body {
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-dark);
+      line-height: 1.65;
+      margin: 0;
+      padding: 40px;
+      max-width: 820px;
+      margin: 0 auto;
+      background-color: var(--bg-body);
+    }
+    
+    /* Header Styles */
+    header {
+      margin-bottom: 25px;
+    }
+    h1 {
+      font-size: 24pt;
+      color: var(--text-dark);
+      margin-top: 0;
+      margin-bottom: 6px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      font-size: 13pt;
+      color: var(--text-gray);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .contact-line {
+      color: var(--text-muted);
+      font-size: 9.5pt;
+      margin-bottom: 20px;
+      border-bottom: 2.5px solid var(--primary);
+      padding-bottom: 12px;
+    }
+    .contact-line a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .contact-line a:hover {
+      text-decoration: underline;
+    }
+    
+    /* Section Headings */
+    h2 {
+      font-size: 13.5pt;
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 6px;
+      margin-top: 30px;
+      margin-bottom: 16px;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 700;
+      page-break-after: avoid;
+    }
+    h3 {
+      font-size: 11pt;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      color: var(--text-dark);
+      font-weight: 600;
+      page-break-after: avoid;
+    }
+    p {
+      margin-top: 0;
+      margin-bottom: 10px;
+      color: var(--text-gray);
+    }
+    
+    /* Lists */
+    ul {
+      margin-top: 0;
+      margin-bottom: 12px;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 5px;
+      color: var(--text-gray);
+      font-size: 10pt;
+    }
+    .nested-list {
+      margin-top: 4px;
+      margin-bottom: 4px;
+      list-style-type: circle;
+    }
+    .nested-list li {
+      margin-bottom: 4px;
+    }
+    
+    /* Blockquotes */
+    blockquote.role-badge-row {
+      margin: 0 0 10px 0;
+      padding: 6px 12px;
+      background: var(--bg-gray); /* Unified blockquote background (#beeef4) */
+      border-left: 4px solid var(--primary);
+      border-top: 1px solid var(--border-color);
+      border-right: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+      color: var(--text-dark);
+      font-style: normal;
+      font-size: 9.5pt;
+      page-break-inside: avoid;
+    }
+    
+    /* Skills Table - 2 columns transposed */
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      margin-bottom: 25px;
+      page-break-inside: auto;
+    }
+    .skills-table tr {
+      page-break-inside: avoid; /* Prevent row splitting */
+    }
+    .skills-table th, .skills-table td {
+      border: 1.5px solid var(--border-color);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+      font-size: 9.5pt;
+    }
+    .skills-table th {
+      background-color: var(--bg-gray); /* Unified table header background (#beeef4) */
+      color: var(--text-dark);
+      font-weight: 700;
+    }
+    .skills-table td:first-child {
+      font-weight: 700;
+      background-color: var(--bg-gray); /* Unified Category column background (#beeef4) */
+      width: 25%;
+      color: var(--text-dark);
+    }
+    .skills-table td:last-child {
+      width: 75%;
+      background-color: var(--bg-card); /* Clean background for Competencies descriptions */
+    }
+    .cell-list {
+      margin: 0;
+      padding-left: 15px;
+      list-style-type: square;
+    }
+    .cell-list li {
+      margin-bottom: 4px;
+      color: var(--text-gray);
+    }
+
+    /* Top Controls styling */
+    .controls {
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 9999px;
+      font-size: 9pt;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1.5px solid var(--controls-btn-border);
+      background-color: var(--controls-btn-bg);
+      color: var(--controls-btn-text);
+      box-shadow: var(--controls-btn-shadow);
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      background-color: var(--bg-gray);
+      border-color: var(--primary);
+    }
+
+    .btn svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+    
+    /* Print optimizations */
+    @media print {
+      :root, [data-theme="dark"] {
+        --bg-body: #ffffff !important;
+        --bg-card: #ffffff !important;
+        --primary: #0284c7 !important;
+        --text-dark: #0f172a !important;
+        --text-gray: #334155 !important;
+        --text-muted: #475569 !important;
+        --border-color: #beeef4 !important;
+        --bg-gray: #beeef4 !important;
+      }
+      body {
+        padding: 0;
+        margin: 0;
+        font-size: 10pt;
+        background-color: #ffffff !important;
+        color: #0f172a !important;
+      }
+      .controls {
+        display: none !important;
+      }
+      @page {
+        size: A4;
+        margin: 1.6cm 1.8cm;
+      }
+      h2 {
+        margin-top: 25px;
+        page-break-after: avoid;
+      }
+      h3 {
+        page-break-after: avoid;
+      }
+      .skills-table {
+        page-break-inside: auto;
+      }
+      blockquote.role-badge-row {
+        page-break-inside: avoid;
+      }
+      li {
+        page-break-inside: avoid;
+      }
+    }
+  </style>
 </head>
+<body data-theme="light">
 
-<body data-theme="dark">
-
-  <div class="container">
-
-    <!-- Top Button Controls -->
-    <div class="controls">
-      <button class="btn" id="theme-btn" aria-label="切換深淺色主題">
-        <!-- Sun icon for light mode (visible when dark) -->
-        <svg id="theme-sun" viewBox="0 0 24 24" style="display: none;">
-          <path
-            d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.02-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.01c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z" />
-        </svg>
-        <!-- Moon icon for dark mode (visible when light) -->
-        <svg id="theme-moon" viewBox="0 0 24 24">
-          <path
-            d="M12.3 22h-.1c-5.5 0-10-4.5-10-10C2.2 6.8 6.2 2.5 11.5 2c.6-.1 1.2.4 1.1 1-.1.5-.5.9-1 1-3.6.7-6.2 3.9-6.2 7.7 0 4.4 3.6 8 8 8 3.8 0 7-2.6 7.7-6.2.1-.5.5-.9 1-1 .6-.1 1.2.4 1.1 1-.5 5.3-4.8 9.3-10.1 9.5z" />
-        </svg>
-        <span id="theme-text">切換淺色</span>
-      </button>
-      <button class="btn" onclick="window.print()" aria-label="匯出為 PDF / 列印">
-        <svg viewBox="0 0 24 24">
-          <path
-            d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z" />
-        </svg>
-        <span>另存 PDF / 列印</span>
-      </button>
-    </div>
-
-    <!-- Header / Hero Section -->
-    <header>
-      <div class="header-layout">
-        <div class="header-info">
-          <h1>賴昆佑 Hendry Lai</h1>
-          <div class="title">Application Architect / Enterprise Architect / Principal Technical Consultant</div>
-          <div class="contact-grid">
-            <div class="contact-item">
-              <svg viewBox="0 0 24 24">
-                <path
-                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
-              </svg>
-              <span>台北市信義區</span>
-            </div>
-            <div class="contact-item">
-              <svg viewBox="0 0 24 24">
-                <path
-                  d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-              </svg>
-              <a href="mailto:hendry1108@gmail.com">[Hendry Lai]</a>
-            </div>
-            <div class="contact-item">
-              <svg viewBox="0 0 24 24">
-                <path
-                  d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
-              </svg>
-              <span>09xx-xxx-xxx</span>
-            </div>
-            <div class="contact-item">
-              <svg viewBox="0 0 24 24">
-                <path
-                  d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-1-11v4h2v-4h3l-4-4-4 4h3zm-3 6h8v-2H8v2z" />
-              </svg>
-              <a href="https://www.credly.com/users/hendry-lai" target="_blank" rel="noopener noreferrer">Credly 證照數位徽章
-                (AWS SAP / GCP PCA / CKA)</a>
-            </div>
-          </div>
-        </div>
-        <div class="avatar-wrapper" aria-hidden="true">
-          HL
-        </div>
-      </div>
-    </header>
-
-    <!-- Professional Summary -->
-    <section class="section-card">
-      <div class="section-title-wrapper">
-        <svg class="section-title-icon" viewBox="0 0 24 24">
-          <path
-            d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
-        </svg>
-        <h2 class="section-title">職涯總結 (Professional Summary)</h2>
-      </div>
-      <p style="font-size: 1.05rem; margin-bottom: 20px; color: var(--text-primary); font-weight: 500;">
-        擁有 <strong>18+ 年 IT 領域資歷</strong>，曾任 <strong>IBM Consulting 應用系統架構師</strong>。
-      </p>
-      <ul class="summary-list">
-        <li>
-          <strong>架構專業</strong>
-          <span class="summary-desc">專精於跨國企業與泛金融核心系統轉換 (Core Transformation) 的頂層規劃、微服務解耦與雲原生架構落地。</span>
-        </li>
-        <li>
-          <strong>職涯軌跡</strong>
-          <span class="summary-desc">端到端資歷完整，歷任部門主管、售前顧問、PM/TPM、EA/AA、SA/SD 至 DBA。</span>
-        </li>
-        <li>
-          <strong>產業經驗</strong>
-          <span class="summary-desc">具備大型高科技製造業、跨國物流航運、指標性金控與國家級高併發平台的專案實戰與治理經驗。</span>
-        </li>
-      </ul>
-
-      <!-- Quick Stats Badges -->
-      <div class="stats-grid">
-        <div class="stat-card">
-          <div class="stat-num">18+</div>
-          <div class="stat-label">IT 產業資歷 (年)</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">IBM</div>
-          <div class="stat-label">企業級應用架構師</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">CKA/AWS/GCP</div>
-          <div class="stat-label">雲端與架構專業認證</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Core Competencies -->
-    <section class="section-card">
-      <div class="section-title-wrapper">
-        <svg class="section-title-icon" viewBox="0 0 24 24">
-          <path d="M12 2L2 22h20L12 2zm0 3.99L19.53 19H4.47L12 5.99zM13 16h-2v2h2v-2zm0-6h-2v4h2v-4z" />
-        </svg>
-        <h2 class="section-title">核心技能矩陣 (Core Competencies)</h2>
-      </div>
-
-      <div class="skills-grid">
-        <!-- Category 1 -->
-        <div class="skills-category">
-          <h3 class="skills-category-title">
-            <svg viewBox="0 0 24 24">
-              <path
-                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z" />
-            </svg>
-            企業架構與戰略治理 (EA & Governance)
-          </h3>
-          <ul class="skills-list">
-            <li><strong>雲端遷移戰略與高階藍圖規劃</strong><span class="skill-desc">雲端遷移深度評估與目標架構設計</span></li>
-            <li><strong>核心與周邊解耦</strong><span class="skill-desc">金融壽險傳統核心之微服務拆解戰略</span></li>
-            <li><strong>人力工作量估算 (FTE)</strong><span class="skill-desc">量化 IT 治理與混合式人才賦能戰略</span></li>
-            <li><strong>大型舊系統逆向重構</strong><span class="skill-desc">老舊大型系統無縫移轉與解耦</span></li>
-            <li><strong>Clean Architecture / 六角模型</strong><span class="skill-desc">高品質軟體工程設計模式與治理</span></li>
-          </ul>
-        </div>
-
-        <!-- Category 2 -->
-        <div class="skills-category">
-          <h3 class="skills-category-title">
-            <svg viewBox="0 0 24 24">
-              <path
-                d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z" />
-            </svg>
-            微服務與分散式系統 (Microservices)
-          </h3>
-          <ul class="skills-list">
-            <li><strong>Java / Spring Boot 微服務架構設計與實作</strong><span class="skill-desc">企業級 Foundation 及開箱即用應用 Starter
-                模組</span></li>
-            <li><strong>Saga Pattern 分布式交易機制</strong><span class="skill-desc">保障跨微服務數據交易之一致性</span></li>
-            <li><strong>高頻 API 認證授權與動態路由</strong><span class="skill-desc">安全高效之微服務邊界與Gateway對接</span></li>
-            <li><strong>多層快取設計</strong><span class="skill-desc">分散式快取架構與效能優化 (Caffeine + Redis)</span></li>
-          </ul>
-        </div>
-
-        <!-- Category 3 -->
-        <div class="skills-category">
-          <h3 class="skills-category-title">
-            <svg viewBox="0 0 24 24">
-              <path
-                d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM19 18H6c-2.21 0-4-1.79-4-4 0-2.05 1.53-3.76 3.56-3.97l1.07-.11.5-.95C8.08 7.14 9.94 6 12 6c2.62 0 4.88 1.86 5.39 4.43l.3 1.5 1.53.11c1.56.1 2.78 1.41 2.78 2.96 0 1.65-1.35 3-3 3z" />
-            </svg>
-            雲原生與 DevOps/SRE (Cloud & DevOps)
-          </h3>
-          <ul class="skills-list">
-            <li><strong>AWS SAP / GCP PCA / CKA 認證</strong><span class="skill-desc">雙公有雲頂級架構師與 Kubernetes 治理</span></li>
-            <li><strong>RedHat OpenShift (OCP) 容器平台治理</strong><span class="skill-desc">地端準雲端企業級容器管理</span></li>
-            <li><strong>DevSecOps 與 GitOps 治理</strong><span class="skill-desc">自動化 CI/CD 流水線與聲明式部署建置</span></li>
-            <li><strong>LGTM 監控觀測 / EFK 集中式日誌管理</strong><span class="skill-desc">端到端系統觀測性與日誌蒐集</span></li>
-          </ul>
-        </div>
-
-        <!-- Category 4 -->
-        <div class="skills-category">
-          <h3 class="skills-category-title">
-            <svg viewBox="0 0 24 24">
-              <path
-                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
-            </svg>
-            資料庫與企業系統 (Database & Enterprise)
-          </h3>
-          <ul class="skills-list">
-            <li><strong>Database-as-Code (Liquibase 落地)</strong><span class="skill-desc">資料庫結構版控與安全變更</span></li>
-            <li><strong>Oracle DB 架構優化 / PostgreSQL HA 配置</strong><span class="skill-desc">資料儲存與高可用架構</span></li>
-            <li><strong>金融帳務與總帳系統</strong><span class="skill-desc">結算資料在超大數據量下之一致性</span></li>
-            <li><strong>Oracle EBS / WebLogic / SOA Suite 底蘊</strong><span class="skill-desc">豐富的企業異質系統整合經驗</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Key Projects (Interactive Accordion) -->
-    <section class="section-card">
-      <div class="section-title-wrapper">
-        <svg class="section-title-icon" viewBox="0 0 24 24">
-          <path
-            d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
-        </svg>
-        <h2 class="section-title">關鍵專案實績 (Key Projects)</h2>
-      </div>
-
-      <div class="projects-header-actions">
-        <p style="font-size: 0.9rem; color: var(--text-muted);">點擊專案列可展開/收合詳細貢獻內容</p>
-        <button class="accordion-toggle-all" id="toggle-all-projects-btn">全部展開</button>
-      </div>
-
-      <div class="project-accordion">
-
-        <!-- Project 1 -->
-        <div class="project-accordion-item">
-          <div class="project-header">
-            <div class="project-title-info">
-              <span class="project-num">01</span>
-              <span class="project-title">某外商人壽現代化系統架構轉型專案</span>
-            </div>
-            <span class="project-role-badge">擔任角色：企業架構師 / 技術顧問</span>
-            <svg class="project-chevron" viewBox="0 0 24 24">
-              <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
-            </svg>
-          </div>
-          <div class="project-content">
-            <div class="project-details">
-              <ul class="project-bullets">
-                <li><strong>戰略解耦</strong><span class="desc">調研 50+ 套舊核心系統，應用 DDD 限界上下文 (Bounded Context) 與 Context Map
-                    精準釐清業務邊界，提出「先瘦核、再轉核」策略，成功將複雜通路佣獎與金流邏輯抽離至外圍周邊系統。</span></li>
-                <li><strong>雙軌架構</strong><span class="desc">設計滿足本地監管合規之「準雲端容器平台」先行架構，規劃三大中台樞紐（API / 金流 / 資料），以 Strangler
-                    Fig Pattern (絞殺者模式) 達成未來無縫平移公有雲之技術彈性。</span></li>
-                <li><strong>量化治理</strong><span class="desc">基於 Conway's Law 建立遷移優先序試算模型，精算未來各角色 AP 人力需求分佈
-                    (FTE)，規劃混合式補員與賦能策略以解決團隊技術斷層。</span></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="project-accordion-item">
-          <div class="project-header">
-            <div class="project-title-info">
-              <span class="project-num">02</span>
-              <span class="project-title">某人壽核心轉換專案</span>
-            </div>
-            <span class="project-role-badge">擔任角色：主架構師 (Lead Architect / TPM)</span>
-            <svg class="project-chevron" viewBox="0 0 24 24">
-              <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
-            </svg>
-          </div>
-          <div class="project-content">
-            <div class="project-details">
-              <ul class="project-bullets">
-                <li><strong>框架研發</strong><span class="desc">主導研發企業級微服務底座 Foundation 及核心應用 Starter 模組，運用 SOLID
-                    原則高度抽象化基礎底層能力，規範後續微服務之標準化開發，確保架構一致性並提升開發效率。</span></li>
-                <li><strong>卓越工程</strong><span class="desc">導入 Liquibase 實現
-                    Database-as-Code，並設計最小權限安全變更機制，建立前後端應用與自動化排程呼叫容器 Job 之 GitOps 連續交付流程。</span></li>
-                <li><strong>架構治理</strong><span class="desc">建立常態化架構評審與 ADR
-                    決策機制，確保技術選型與演進軌跡透明，作為代表團隊對接客戶技術高層之主要技術溝通窗口。</span></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="project-accordion-item">
-          <div class="project-header">
-            <div class="project-title-info">
-              <span class="project-num">03</span>
-              <span class="project-title">某證券核心轉型專案</span>
-            </div>
-            <span class="project-role-badge">擔任角色：主架構師 / 技術中台 Leader</span>
-            <svg class="project-chevron" viewBox="0 0 24 24">
-              <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
-            </svg>
-          </div>
-          <div class="project-content">
-            <div class="project-details">
-              <ul class="project-bullets">
-                <li><strong>中台化實踐</strong><span class="desc">作為技術中台負責人，規劃並實踐高吞吐量、低延遲的微服務中台架構，採用 Saga 模式與 Transactional
-                    Outbox 保證跨服務交易一致性，定義核心元件與多方異質系統對接邊界。</span></li>
-                <li><strong>技術領導力</strong><span class="desc">帶領團隊進行高頻交易場景下的架構決策、重構與效能權衡 (Trade-offs), 建立高頻 API
-                    認證授權與動態路由規範，奠定核心技術棧標準。</span></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 4 -->
-        <div class="project-accordion-item">
-          <div class="project-header">
-            <div class="project-title-info">
-              <span class="project-num">04</span>
-              <span class="project-title">某外商人壽保單管理應用系統建置</span>
-            </div>
-            <span class="project-role-badge">擔任角色：專案應用系統架構師</span>
-            <svg class="project-chevron" viewBox="0 0 24 24">
-              <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
-            </svg>
-          </div>
-          <div class="project-content">
-            <div class="project-details">
-              <ul class="project-bullets">
-                <li><strong>雲原生整合</strong><span class="desc">主導規劃傳統保險保單管理 (PAS) 應用系統模組轉型，成功整合與序列串接至 RedHat OpenShift
-                    (OCP) 容器平台，提升系統可用性。</span></li>
-                <li><strong>持續交付</strong><span class="desc">建置持續整合與交付平台（Azure
-                    DevOps），制定容器化部署與維運規範，大幅提升外商壽險核心應用的交付與部署效能。</span></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 5 -->
-        <div class="project-accordion-item">
-          <div class="project-header">
-            <div class="project-title-info">
-              <span class="project-num">05</span>
-              <span class="project-title">某銀行金融核心 / 總帳與信用卡體系系列專案</span>
-            </div>
-            <span class="project-role-badge">擔任角色：應用系統架構師</span>
-            <svg class="project-chevron" viewBox="0 0 24 24">
-              <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
-            </svg>
-          </div>
-          <div class="project-content">
-            <div class="project-details">
-              <ul class="project-bullets">
-                <li><strong>極致一致性</strong><span
-                    class="desc">深度參與金融核心與信用卡轉型，依據總帳與卡處業務擬定強一致性交易處理原則，確保核心帳務在超大流量與巨量數據下的交易一致性與法規合規。</span></li>
-                <li><strong>平滑切換 (Parallel Run)</strong><span
-                    class="desc">主導新舊核心交替期間總帳段的「平行驗證計畫」規劃與實施，設計雙軌並行比對機制，最大程度降低切換風險，並輔導團隊導入 DevOps CI/CD 與自動化比對。</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 6 -->
-        <div class="project-accordion-item">
-          <div class="project-header">
-            <div class="project-title-info">
-              <span class="project-num">06</span>
-              <span class="project-title">某交通運輸業高併發核心平台轉換專案</span>
-            </div>
-            <span class="project-role-badge">擔任角色：技術顧問</span>
-            <svg class="project-chevron" viewBox="0 0 24 24">
-              <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
-            </svg>
-          </div>
-          <div class="project-content">
-            <div class="project-details">
-              <ul class="project-bullets">
-                <li><strong>GitOps 落地</strong><span class="desc">於轉換期進場，導入 ArgoCD 實現 GitOps 宣告式自動化部署，規劃並編寫高品質 Jenkins
-                    CI/CD 自動化流水線腳本。</span></li>
-                <li><strong>深層解題與穩定性 (Resilience)</strong><span class="desc">優化大型 LGTM (Loki, Grafana, Tempo, Mimir)
-                    觀測平台與 PostgreSQL HA，解決多起涉及容器網路 (CNI)、資源爭用、連線池等底層技術瓶頸，並設計限流與 Bulkhead 等系統穩定性防禦。</span></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 7 -->
-        <div class="project-accordion-item">
-          <div class="project-header">
-            <div class="project-title-info">
-              <span class="project-num">07</span>
-              <span class="project-title">某航運核心系統 Web 化專案</span>
-            </div>
-            <span class="project-role-badge">擔任角色：技術顧問 / 架構與重構工程</span>
-            <svg class="project-chevron" viewBox="0 0 24 24">
-              <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
-            </svg>
-          </div>
-          <div class="project-content">
-            <div class="project-details">
-              <ul class="project-bullets">
-                <li><strong>Legacy 逆向工程</strong><span class="desc">負責將傳統 Client-Server (D2K/Applet)
-                    體系之核心航運系統解耦，將具備龐大歷史包袱的業務邏輯平滑移轉並重新實現在現代化 Web 架構中。</span></li>
-                <li><strong>系統解耦優化</strong><span class="desc">採用 ZK Framework
-                    搭配技術中介層設計，優化跨國物流高難度數據交換之穩定性與錯誤容忍，確保核心業務連續性。</span></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 8 -->
-        <div class="project-accordion-item">
-          <div class="project-header">
-            <div class="project-title-info">
-              <span class="project-num">08</span>
-              <span class="project-title">某高科技製造集團 ERP 系統導入</span>
-            </div>
-            <span class="project-role-badge">擔任角色：庫存模組技術顧問</span>
-            <svg class="project-chevron" viewBox="0 0 24 24">
-              <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
-            </svg>
-          </div>
-          <div class="project-content">
-            <div class="project-details">
-              <ul class="project-bullets">
-                <li><strong>跨國流程規劃</strong><span
-                    class="desc">擔任核心客製項目中關鍵庫存模組負責人，深入跨國高科技製造業核心供應鏈（包含採購、製造與成本模組），於底層巨量資料庫實施複雜商務與結算邏輯。</span></li>
-                <li><strong>SOA 架構整合</strong><span class="desc">主導 ERP 客製功能與企業內部八大核心資訊系統、SOA
-                    整合架構之對接與溝通協作，奠定扎實的大型異質系統資料流與中介軟體整合底蘊。</span></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Work History -->
-    <section class="section-card">
-      <div class="section-title-wrapper">
-        <svg class="section-title-icon" viewBox="0 0 24 24">
-          <path
-            d="M19 3h-4.18C14.4 1.84 13.3 1 12 1c-1.3 0-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm2 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" />
-        </svg>
-        <h2 class="section-title">工作經歷 (Work History)</h2>
-      </div>
-
-      <div class="timeline">
-
-        <!-- Job 1 -->
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
-          <div class="timeline-header">
-            <div>
-              <h3 class="company-title">台灣國際商業機器諮詢服務 IBM Consulting</h3>
-              <div class="job-title">Application Architect (應用系統架構師)</div>
-            </div>
-            <span class="date-badge">2021.11 - 2026.06</span>
-          </div>
-          <div class="timeline-body">
-            <ul>
-              <li>負責大金融與跨國企業客戶之<strong>應用系統架構規劃、設計與系統整合策略</strong>。</li>
-              <li>主導大型專案技術選型、高可用容災設計與高階技術團隊溝通協調。</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Job 2 -->
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
-          <div class="timeline-header">
-            <div>
-              <h3 class="company-title">安永諮詢服務 EY Advisory</h3>
-              <div class="job-title">經理 (Manager) / 高級顧問 (Senior Consultant)</div>
-            </div>
-            <span class="date-badge">2016.10 - 2021.10</span>
-          </div>
-          <div class="timeline-body">
-            <ul>
-              <li><strong>經理職責</strong>：規劃與實施專案所需的 IT 技術解決方案，管理開發時程與交付品質，並進行團隊成員技能轉型賦能。</li>
-              <li><strong>高級顧問職責</strong>：執行業務分析 (BA)、系統分析 (SA) 與系統設計 (SD)，帶領關鍵程式開發與技術障礙排除。</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Job 3 -->
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
-          <div class="timeline-header">
-            <div>
-              <h3 class="company-title">麥奇數位 TutorABC</h3>
-              <div class="job-title">ERP 管理維運工程師</div>
-            </div>
-            <span class="date-badge">2016.04 - 2016.10</span>
-          </div>
-          <div class="timeline-body">
-            <ul>
-              <li>負責企業核心 <strong>ERP 系統的架構規劃、跨模組數據維護與系統可用性運維</strong>。</li>
-              <li>深度支持前端業務需求，客製與串接資料庫報表及結算功能。</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Job 4 -->
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
-          <div class="timeline-header">
-            <div>
-              <h3 class="company-title">潤得康 資訊服務 ReadyCom eService</h3>
-              <div class="job-title">顧問經理 (Consulting Manager) / 顧問 (Consultant)</div>
-            </div>
-            <span class="date-badge">2010.12 - 2016.02</span>
-          </div>
-          <div class="timeline-body">
-            <ul>
-              <li><strong>顧問經理職責</strong>：管理與指導 4 人以上技術團隊，負責專案完整生命週期執行、架構與技術支援、售前技術對接。</li>
-              <li><strong>顧問職責</strong>：執行專案管理、大型系統分析與設計、核心業務代碼編寫與資料庫效能調優。</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Job 5 -->
-        <div class="timeline-item">
-          <div class="timeline-marker"></div>
-          <div class="timeline-header">
-            <div>
-              <h3 class="company-title">前進國際 AdvancedTEK</h3>
-              <div class="job-title">顧問 (Consultant)</div>
-            </div>
-            <span class="date-badge">2008.08 - 2010.12</span>
-          </div>
-          <div class="timeline-body">
-            <ul>
-              <li>執行 ERP 領域核心模組（庫存、採購、分銷）之<strong>系統分析、程式客製開發與巨量報表調優</strong>。</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-      <p>© 2026 Hendry Lai. Built with HTML, CSS, and JS for modern recruiters. Optimize for A4 PDF Print.</p>
-    </footer>
-
+  <!-- Top Button Controls -->
+  <div class="controls">
+    <button class="btn" id="theme-btn" aria-label="切換深淺色主題">
+      <!-- Sun icon for light mode (visible when dark) -->
+      <svg id="theme-sun" viewBox="0 0 24 24" style="display: none;">
+        <path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.02-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.01c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z" />
+      </svg>
+      <!-- Moon icon for dark mode (visible when light) -->
+      <svg id="theme-moon" viewBox="0 0 24 24">
+        <path d="M12.3 22h-.1c-5.5 0-10-4.5-10-10C2.2 6.8 6.2 2.5 11.5 2c.6-.1 1.2.4 1.1 1-.1.5-.5.9-1 1-3.6.7-6.2 3.9-6.2 7.7 0 4.4 3.6 8 8 8 3.8 0 7-2.6 7.7-6.2.1-.5.5-.9 1-1 .6-.1 1.2.4 1.1 1-.5 5.3-4.8 9.3-10.1 9.5z" />
+      </svg>
+      <span id="theme-text">切換深色</span>
+    </button>
+    <button class="btn" onclick="window.print()" aria-label="匯出為 PDF / 列印">
+      <svg viewBox="0 0 24 24">
+        <path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z" />
+      </svg>
+      <span>另存 PDF / 列印</span>
+    </button>
   </div>
 
-  <!-- JavaScript Interactivity -->
-  <!-- JavaScript Interactivity -->
-  <script src="js/app.js" defer></script>
-</body>
 
+  <header>
+    <h1>賴昆佑 Hendry Lai</h1>
+    <div class="subtitle">Senior Solutions Architect (Enterprise Migration & Modernization)</div>
+    <div class="contact-line">
+      台北市信義區 | <a href="mailto:hendry.lai.1108@gmail.com">hendry.lai.1108@gmail.com</a> | 0955-431108 | <a href="https://www.credly.com/users/hendry-lai" target="_blank">Credly 證照數位徽章 (AWS SAP / GCP PCA / CKA)</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>職涯總結 (Professional Summary)</h2>
+    <p>擁有 <strong>18+ 年 IT 領域資歷</strong>，曾任 <strong>IBM Consulting 應用系統架構師</strong>。</p>
+    <ul>
+      <li><strong>雲端與架構專業</strong>：專注於大型企業與泛金融核心轉換的遷移規劃、微服務解耦與雲原生架構落地，主導企業雲端遷移戰略設計。</li>
+      <li><strong>職涯軌跡</strong>：歷任部門主管、售前顧問、PM/TPM、EA/AA、SA/SD 至 DBA 等多樣化角色。</li>
+      <li><strong>產業與合規經驗</strong>：具備金控、人壽保險、物流與交通運輸專案實務，落實符合金融內規與監管要求之架構設計，並具混合雲與異質環境下之架構規劃能力。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>核心技能矩陣 (Core Competencies)</h2>
+    <table class="skills-table">
+      <tr>
+        <th>技能分類 (Category)</th>
+        <th>核心能力描述 (Competencies)</th>
+      </tr>
+      <tr>
+        <td><strong>企業架構與雲端戰略<br>(EA & Cloud Strategy)</strong></td>
+        <td>
+          <ul class="cell-list">
+            <li><strong>雲端遷移戰略與架構藍圖規劃</strong>：主導大型企業遷移與目標架構設計</li>
+            <li><strong>核心與周邊解耦</strong>：金融傳統核心系統之微服務拆解戰略</li>
+            <li><strong>核心系統重構與現代化</strong>：既有系統之現代化架構重構</li>
+            <li><strong>人力工作量估算 (FTE Model)</strong>：IT 治理與混合式補員與功能策略</li>
+            <li><strong>Clean Architecture / 六角模型</strong>：高品質軟體工程設計模式與架構治理</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td><strong>金融與保險業務領域<br>(Financial & Insurance Domain)</strong></td>
+        <td>
+          <ul class="cell-list">
+            <li><strong>壽險核心與通路金流整合</strong>：新契約、保全、理賠、收付與異質系統整合實務</li>
+            <li><strong>銀行核心轉換帳務系統</strong>：存放款核心帳務、總帳、應收應付、固定資產等核心帳務模組</li>
+            <li><strong>證券交易與核心中台對接邊界</strong>：證券核心中台整合與對接架構設計</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td><strong>微服務與應用架構<br>(Microservices & Application)</strong></td>
+        <td>
+          <ul class="cell-list">
+            <li><strong>Java / Spring Boot 微服務企業級框架規劃設計與開發</strong>：微服務底座 Foundation 及通用模組開發</li>
+            <li><strong>Saga Pattern 分布式交易機制</strong>：跨微服務資料庫交易之最終一致性</li>
+            <li><strong>API Gateway 規劃、安全驗證與流量調度機制</strong>：安全認證授權與動態流量路由</li>
+            <li><strong>Redis 分布式快取與多層快取設計</strong>：效能調優與低延遲快取策略 (Caffeine + Redis)</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td><strong>容器與雲原生平台<br>(Containers & Cloud Native)</strong></td>
+        <td>
+          <ul class="cell-list">
+            <li><strong>AWS SAP / GCP PCA / CKA 認證</strong>：雙雲架構師認證與 Kubernetes 治理實務</li>
+            <li><strong>RedHat OpenShift (OCP) 容器平台治理</strong>：地端企業級容器管理與高可用架構</li>
+            <li><strong>CI/CD 自動化流水線建置 (Azure DevOps / Jenkins / Bamboo)</strong>：基於 Azure DevOps / Jenkins 的交付標準</li>
+            <li><strong>GitOps 聲明式部署與配置管理 (ArgoCD / Ansible)</strong>：ArgoCD 與 Ansible 自動化部署與變更</li>
+            <li><strong>LGTM 監控觀測 / EFK 集中式日誌管理</strong>：端到端可觀測性與日誌蒐集整合</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td><strong>後端支援服務與整合<br>(Backing Services)</strong></td>
+        <td>
+          <ul class="cell-list">
+            <li><strong>Database-as-Code (Liquibase 落地)</strong>：資料庫架構變更版本控制與防呆</li>
+            <li><strong>資料庫應用設計與交易效能優化</strong>：Oracle RAC、PostgreSQL 與 MSSQL 之 AP 數據存取設計、SQL 與預存程序重構</li>
+            <li><strong>高併發連線管理與資源調優</strong>：連線池優化、資料庫資源配置與高可用效能調校實務</li>
+            <li><strong>Kafka 訊息佇列與非同步架構設計</strong>：高吞吐非同步資料流與解耦設計</li>
+            <li><strong>Oracle EBS / WebLogic / SOA Suite 整合</strong>：大型異質系統與中間件整合經驗</li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>關鍵專案實績 (Key Projects)</h2>
+
+    <h3>1. 某人壽核心轉換專案</h3>
+    <blockquote class="role-badge-row"><strong>擔任角色</strong>：主架構師 (Lead Architect / TPM) | <strong>行業分類</strong>：金融與保險業 (人壽保險)</blockquote>
+    <ul>
+      <li><strong>框架規劃設計與開發</strong>：規劃設計與開發微服務底座 Foundation。設計純 Java 低侵入觀測與 Saga 交易規格庫，解耦業務領域與底層框架，確保架構一致與高彈性。</li>
+      <li><strong>工程實踐</strong>：導入 Liquibase 實現 Database-as-Code 並配置 Git 防呆檢查；基於 Bamboo + Kustomize 建立 OpenShift 宣告式部署與 CI/CD。</li>
+      <li><strong>架構治理</strong>：建立常態化架構評審與版本發佈與交付對齊機制，作為代表團隊對接客戶技術高層之主要技術溝通窗口。</li>
+    </ul>
+
+    <h3>2. 某證券核心轉換專案</h3>
+    <blockquote class="role-badge-row"><strong>擔任角色</strong>：主架構師 / 技術中台 Leader | <strong>行業分類</strong>：金融與保險業 (證券交易)</blockquote>
+    <ul>
+      <li><strong>系統整合與介面標準</strong>：主導新核心中心端與外圍異質系統對接介面之標準化定義，制定統一的 API 通訊合約與資料格式規範，奠定系統整合標準。</li>
+      <li><strong>容器平台與觀測治理</strong>：規劃地端 OpenShift (OCP) 容器平台架構，建置自動化部署流水線與端到端監控觀測系統，確保大交易量下底層平台的高可用與維運效能。</li>
+    </ul>
+
+    <h3>3. 某外商人壽現代化核心轉換專案</h3>
+    <blockquote class="role-badge-row"><strong>擔任角色</strong>：企業架構師 / 技術顧問 | <strong>行業分類</strong>：金融與保險業 (人壽保險)</blockquote>
+    <ul>
+      <li><strong>系統邊界規劃</strong>：調研對標數十套既有系統，釐清核心與周邊功能範圍，並將不適用新核心之系統劃分為「本地合規」、「功能客製」與「技術整合」三類進行歸域評估。</li>
+      <li><strong>架構戰略設計</strong>：設計滿足金融監管之地端雲原生容器平台先行方案，規劃整合中台，確保未來平移公有雲之技術彈性。</li>
+      <li><strong>人力工作量評估</strong>：建立應用系統遷移優先序與評估模型，精算轉換過程之 AP 開發與維運人力模型 (FTE)，協助企業對齊 IT 治理戰略。</li>
+    </ul>
+
+    <h3>4. 某外商人壽保單管理系統建置</h3>
+    <blockquote class="role-badge-row"><strong>擔任角色</strong>：專案應用系統架構師 | <strong>行業分類</strong>：金融與保險業 (人壽保險)</blockquote>
+    <ul>
+      <li><strong>雲原生整合</strong>：主導規劃傳統保險保單管理系統模組轉型，成功整合與序列串接至 RedHat OpenShift (OCP) 容器平台。</li>
+      <li><strong>持續交付</strong>：建置持續整合與交付平台（Azure DevOps），制定容器化部署與維運規範，提升外商壽險核心應用的交付效能。</li>
+    </ul>
+
+    <h3>5. 某銀行金融核心 / 總帳與信用卡體系系列專案</h3>
+    <blockquote class="role-badge-row"><strong>擔任角色</strong>：應用系統架構師 | <strong>行業分類</strong>：金融與保險業 (銀行帳務)</blockquote>
+    <ul>
+      <li><strong>總帳核心系統導入</strong>：主導銀行總帳與財務系統之導入與客製開發，設計多模組帳務整合與複雜會計分錄處理機制。</li>
+      <li><strong>巨量帳務資料庫設計</strong>：針對大數據量之帳務交易，設計信用卡折讓與代收代付自動化對帳程序，並於 Oracle RAC 進行資料庫預存程序與效能優化。</li>
+      <li><strong>金融 DevOps 轉型實踐</strong>：引導團隊進行 DevOps 轉型，主導將總帳與財務系統由 SVN 移轉至 GitLab，並設計 Jenkins CI/CD 自動化部署流水線，消除部署失誤。</li>
+      <li><strong>平行驗證架構設計</strong>：設計核心轉換（核轉）過程之總帳雙系統平行驗證架構，建立三道帳務防線（明細對總帳、新舊科目餘額比對、分戶帳與總帳核對），具備豐富的帳務驗證實作經驗。</li>
+    </ul>
+
+    <h3>6. 某交通運輸業高併發核心平台轉換專案</h3>
+    <blockquote class="role-badge-row"><strong>擔任角色</strong>：技術顧問 | <strong>行業分類</strong>：交通運輸與物流業</blockquote>
+    <ul>
+      <li><strong>GitOps 落地</strong>：於關鍵轉換期進場，導入 ArgoCD 實現 GitOps 宣告式自動化部署，規劃設計與開發 Jenkins 自動化流水線腳本。</li>
+      <li><strong>技術瓶頸排查</strong>：管理大型 EFK 集中式日誌平台與 PostgreSQL，高效排查並解決多起涉及容器網路、系統資源限制、資料庫連線池等底層平台級技術瓶頸。</li>
+    </ul>
+
+    <h3>7. 某航運核心系統 Web 化專案</h3>
+    <blockquote class="role-badge-row"><strong>擔任角色</strong>：技術顧問 / 架構與重構工程 | <strong>行業分類</strong>：航運物流業</blockquote>
+    <ul>
+      <li><strong>核心系統重構與現代化</strong>：負責將傳統 Client-Server (D2K/Applet) 體系之核心航運系統解耦，將具備龐大歷史包袱的業務邏輯平滑移轉並重新實現在現代化 Web 架構中。</li>
+      <li><strong>系統解耦優化</strong>：採用 ZK Framework 搭配技術中介層設計，優化物流高難度數據交換之穩定性，確保核心業務連續性。</li>
+    </ul>
+
+    <h3>8. 某高科技製造集團 ERP 系統導入</h3>
+    <blockquote class="role-badge-row"><strong>擔任角色</strong>：庫存模組技術顧問 | <strong>行業分類</strong>：高科技製造業</blockquote>
+    <ul>
+      <li><strong>系統流程規劃</strong>：庫存模組負責人，深入供應鏈核心流程（庫存、採購、製造與成本模組），主導底層巨量資料庫之複雜商務邏輯與客製化開發。</li>
+      <li><strong>SOA 架構整合</strong>：主導 ERP 客製功能與企業內部八大核心資訊系統、SOA 整合架構之對接與溝通協作，奠定扎實的大型異質系統資料流底蘊。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>其他專案與領域歷練 (Other Projects & Domain Experience)</h2>
+    <ul>
+      <li><strong>金融與保險業 (純網銀、票券)</strong>：
+        <ul class="nested-list">
+          <li><strong>某純網銀核心總帳系統導入</strong>：擔任支援架構師，規劃核心系統整合與資料流對接開發。</li>
+          <li><strong>某票券金融機構核心系統升級</strong>：擔任技術顧問，負責系統主體升級與異質系統整合技術突破。</li>
+        </ul>
+      </li>
+      <li><strong>金融與保險業 (人壽維運)</strong>：
+        <ul class="nested-list">
+          <li><strong>某大型人壽系統維運專案</strong>：擔任技術顧問，規劃與實踐 DevOps 流程優化與 CI/CD 機制落地。</li>
+        </ul>
+      </li>
+      <li><strong>電信與高科技製造業</strong>：
+        <ul class="nested-list">
+          <li><strong>兩大電信集團 ERP 升級與導入</strong>：擔任技術顧問，負責 ERP 庫存與訂單模組整合開發與異質系統對接。</li>
+          <li><strong>多家半導體與高科技製造大廠 ERP 導入</strong>：主導組織架構設計、標籤/PDA整合與 FTP 傳輸平台客製化開發。</li>
+          <li><strong>空廚、電機及消費品大廠 ERP 導入</strong>：負責在製品、物料清單與採購供應鏈模組功能客製化開發。</li>
+        </ul>
+      </li>
+      <li><strong>零售與航空物流業</strong>：
+        <ul class="nested-list">
+          <li><strong>某大型零售集團品保品質管控系統</strong>：與工作流引擎及內部自行開發的整合框架與 SAP 整合。</li>
+          <li><strong>某大型航空公司貨運共同表單平台</strong>：建置航空貨運與地勤跨單位共同作業表單平台。</li>
+        </ul>
+      </li>
+      <li><strong>營建工程與不動產業</strong>：
+        <ul class="nested-list">
+          <li><strong>某大型建設與營造集團系統升級</strong>：主導兩階段業務流程再造、系統升級與內部公文流程引擎整合。</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>工作經歷 (Work History)</h2>
+    <h3>台灣國際商業機器諮詢服務 IBM Consulting</h3>
+    <p><strong>Application Architect</strong> | 2021.11 - 2026.06</p>
+    <ul>
+      <li>負責應用系統架構規劃、設計與整合。</li>
+    </ul>
+
+    <h3>安永諮詢服務 EY Advisory</h3>
+    <p><strong>經理 (Manager) / 高級顧問 (Senior Consultant)</strong> | 2016.10 - 2021.10</p>
+    <ul>
+      <li><strong>經理職責</strong>：規劃與實施專案所需的 IT 技術方案，提升團隊成員技能。</li>
+      <li><strong>高級顧問職責</strong>：執行業務分析、系統分析、系統設計、程式開發與技術支援。</li>
+    </ul>
+
+    <h3>麥奇數位 TutorABC</h3>
+    <p><strong>ERP 管理維運工程師</strong> | 2016.04 - 2016.10</p>
+    <ul>
+      <li>執行 ERP 系統規劃、系統維運與業務需求支持。</li>
+    </ul>
+
+    <h3>潤得康 資訊服務 ReadyCom eService</h3>
+    <p><strong>顧問經理 (Consulting Manager) / 顧問 (Consultant)</strong> | 2010.12 - 2016.02</p>
+    <ul>
+      <li><strong>顧問經理職責</strong>：管理四人以上團隊，負責專案執行、技術支持、專案管理與售前活動。</li>
+      <li><strong>顧問職責</strong>：執行專案管理、系統分析、系統設計、程式開發與系統架構設計。</li>
+    </ul>
+
+    <h3>前進國際 AdvancedTEK</h3>
+    <p><strong>顧問 (Consultant)</strong> | 2008.08 - 2010.12</p>
+    <ul>
+      <li>執行 ERP 領域 of 系統分析、系統設計與程式開發。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>教育背景 (Education)</h2>
+    <ul>
+      <li><strong>國立中央大學</strong> | 資訊管理研究所 碩士 (2007 畢) & 資訊管理學系 學士 (2005 畢)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>專業認證 (Certifications)</h2>
+    <ul>
+      <li><strong>AWS Certified Solutions Architect - Professional (AWS SAP)</strong> | Amazon Web Services</li>
+      <li><strong>Google Cloud Certified Professional Cloud Architect (GCP PCA)</strong> | Google Cloud</li>
+      <li><strong>Certified Kubernetes Administrator (CKA)</strong> | The Linux Foundation</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>語文能力 (Languages)</h2>
+    <ul>
+      <li><strong>中文</strong>：母語 (Native)</li>
+      <li><strong>英文</strong>：中等 (Intermediate / 具備基本工作讀寫能力)</li>
+    </ul>
+  </section>
+
+  <!-- JavaScript Interactivity -->
+  <script>
+    // --- Dark/Light Theme Switcher ---
+    const themeBtn = document.getElementById('theme-btn');
+    const themeSun = document.getElementById('theme-sun');
+    const themeMoon = document.getElementById('theme-moon');
+    const themeText = document.getElementById('theme-text');
+    const body = document.body;
+
+    // Load saved theme or default to light
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    setTheme(savedTheme);
+
+    themeBtn.addEventListener('click', () => {
+      const currentTheme = body.getAttribute('data-theme');
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      setTheme(newTheme);
+    });
+
+    function setTheme(theme) {
+      body.setAttribute('data-theme', theme);
+      localStorage.setItem('theme', theme);
+
+      if (theme === 'dark') {
+        themeSun.style.display = 'inline-block';
+        themeMoon.style.display = 'none';
+        themeText.textContent = '切換淺色';
+      } else {
+        themeSun.style.display = 'none';
+        themeMoon.style.display = 'inline-block';
+        themeText.textContent = '切換深色';
+      }
+    }
+  </script>
+</body>
 </html>
